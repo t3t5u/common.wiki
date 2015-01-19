@@ -1,0 +1,7 @@
+# [common-util](https://github.com/t3t5u/common-util)
+# [common-http](https://github.com/t3t5u/common-http)
+# [common-expression](https://github.com/t3t5u/common-expression)
+# [common-database](https://github.com/t3t5u/common-database)
+# [common-ormlite](https://github.com/t3t5u/common-ormlite)
+# [common-android](https://github.com/t3t5u/common-android)
+# [common-domain](https://github.com/t3t5u/common-domain)
